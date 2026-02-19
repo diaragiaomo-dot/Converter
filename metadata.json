@@ -1,0 +1,7 @@
+{
+  "name": "ImagiConvert AI",
+  "description": "Un'applicazione professionale per convertire, ridimensionare e modificare immagini con l'aiuto dell'intelligenza artificiale Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
